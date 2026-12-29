@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Product Grid</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            text-align: center;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .product {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px gray;
+        }
+
+        h3 {
+            font-size: 16px;
+        }
+
+        p {
+            font-size: 13px;
+        }
+
+        
+        @media (max-width: 1024px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        
+        @media (max-width: 600px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Responsive Product Grid</h2>
+
+        <div class="grid">
+
+            <div class="product">
+                <h3>Product 1</h3>
+                <p>High-quality item with great features.</p>
+                <b>₹499</b>
+            </div>
+
+            <div class="product">
+                <h3>Product 2</h3>
+                <p>Durable and stylish for daily use.</p>
+                <b>₹799</b>
+            </div>
+
+            <div class="product">
+                <h3>Product 3</h3>
+                <p>Lightweight and comfortable.</p>
+                <b>₹1,299</b>
+            </div>
+
+            <div class="product">
+                <h3>Product 4</h3>
+                <p>Trendy design with premium quality.</p>
+                <b>₹999</b>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
